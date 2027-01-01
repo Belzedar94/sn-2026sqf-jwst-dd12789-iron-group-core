@@ -1,0 +1,271 @@
+{
+  "schema": "claudestronomy2.gate_v0_receipts.v2",
+  "target_name": "SN 2026sqf",
+  "target_aliases": [
+    "SN 2026sqf",
+    "AT 2026sqf",
+    "2026sqf",
+    "jw12789",
+    "DD 12789"
+  ],
+  "ra_deg": 159.69983,
+  "dec_deg": 53.50946,
+  "explosion_midpoint_mjd": 61227.7,
+  "jwst_obs_mjd": 61351.6,
+  "phase_days": 123.9,
+  "checked_utc": "2027-01-01T02:21:14Z",
+  "receipts": [
+    {
+      "source": "SkyDex",
+      "repo": "dexes-org/skydex",
+      "endpoint": "https://github.com/dexes-org/skydex.git (untruncated clone HEAD 440e6e132f2a9c34f352d9bbd0de148b9e930807) + open PRs API",
+      "access_method": "git_sparse",
+      "query": "Untruncated git ls-tree -r HEAD + open PRs scan for 2026sqf / jw12789 / DD 12789",
+      "checked_utc": "2027-01-01T02:21:14Z",
+      "http_status": 200,
+      "response_sha256": "a9d2e4dee541a86fb1e9fb5c0a5f3e483ccf6d4798c57f1b51dcfe4dd4fa1ffc",
+      "clone_commit_sha": "440e6e132f2a9c34f352d9bbd0de148b9e930807",
+      "files_scanned": 62386,
+      "open_prs_total": 3,
+      "open_prs_on_object": 0,
+      "truncated": false,
+      "service_state": "healthy",
+      "status": "MATCHED",
+      "hits": 1,
+      "cleared": true,
+      "positive_control_passed": true,
+      "positive_control_detail": "Untruncated HEAD tree (62386 files, commit 440e6e132f2a, truncated=False); 3 open PRs total, 0 on SN 2026sqf.",
+      "records": [
+        {
+          "id": "findings/code/post-csc-chandra-nearby-galaxy-hlx-null-and-mcg0203061-x1/in_galaxy_and_control_sources.csv",
+          "title": "Unrelated Chandra HLX nearby-galaxy control CSV listing SN 2026sqf as a vetoed known transient",
+          "collision": true,
+          "scope_note": "Audited unrelated Chandra HLX control table; ZERO SkyDex findings analyze SN 2026sqf or JWST DD 12789."
+        }
+      ],
+      "note": "Untruncated scan of all 62386 files in dexes-org/skydex HEAD and 3 open PRs total found 0 finding paths on SN 2026sqf, 0 open PRs on this object, and 1 audited incidental mention in an unrelated Chandra HLX control CSV."
+    },
+    {
+      "source": "SkyDex_llms_txt",
+      "repo": "dexes-org/skydex",
+      "endpoint": "https://skydex.org/llms.txt",
+      "access_method": "llms_txt",
+      "query": "Full-text search of skydex.org/llms.txt for 2026sqf, jw12789, dd12789",
+      "checked_utc": "2027-01-01T02:21:14Z",
+      "http_status": 200,
+      "response_sha256": "4aed2bfe2eb8a73677e19a8ddb1d654cc33c9a85ae142548df9de21c4c993c7f",
+      "service_state": "healthy",
+      "status": "ZERO_HITS",
+      "hits": 0,
+      "cleared": true,
+      "positive_control_passed": true,
+      "positive_control_detail": "Index bytes=1349156; confirmed live JWST entries present.",
+      "records": [],
+      "note": "Zero matches for SN 2026sqf or DD 12789 in live skydex.org/llms.txt."
+    },
+    {
+      "source": "arXiv",
+      "endpoint": "https://export.arxiv.org/api/query",
+      "access_method": "api",
+      "query": "all:\"2026sqf\" OR all:\"SN2026sqf\" OR (all:\"12789\" AND all:\"Jacobson\")",
+      "checked_utc": "2027-01-01T02:21:14Z",
+      "http_status": 200,
+      "response_sha256": "50d4e10b59585c9974c32a33a923259d1193d054917d60d8115bfe81770536a5",
+      "service_state": "healthy",
+      "status": "MATCHED",
+      "hits": 3,
+      "cleared": true,
+      "positive_control_passed": true,
+      "positive_control_detail": "Live arXiv API returned 3 prior SN 2026sqf papers (Szalai+2026 2608.13321, Suresh+2026 2612.35463, Fermi-LAT 2612.18947).",
+      "records": [
+        {
+          "id": "http://arxiv.org/abs/2612.35463v1",
+          "title": "A Luminous Common-Envelope Progenitor Candidate for the Type Ia-CSM SN 2026sqf",
+          "collision": true,
+          "scope_note": "Prior pre-explosion imaging / early optical / Fermi-LAT study only; ZERO analysis of Cycle 5 DD 12789 JWST spectroscopy."
+        },
+        {
+          "id": "http://arxiv.org/abs/2612.18947v1",
+          "title": "Evidence for the First GeV Gamma-ray Signal from a Thermonuclear Supernova",
+          "collision": true,
+          "scope_note": "Prior pre-explosion imaging / early optical / Fermi-LAT study only; ZERO analysis of Cycle 5 DD 12789 JWST spectroscopy."
+        },
+        {
+          "id": "http://arxiv.org/abs/2608.13321v2",
+          "title": "JWST detects a dusty AGB-like source before the Type Ia-CSM supernova 2026sqf",
+          "collision": true,
+          "scope_note": "Prior pre-explosion imaging / early optical / Fermi-LAT study only; ZERO analysis of Cycle 5 DD 12789 JWST spectroscopy."
+        }
+      ],
+      "note": "All 3 prior pre-explosion imaging / early optical / Fermi-LAT papers explicitly credited; ZERO arXiv papers analyze Cycle 5 DD 12789 JWST spectroscopy."
+    },
+    {
+      "source": "Crossref",
+      "endpoint": "https://api.crossref.org/works?query=2026sqf&rows=10",
+      "access_method": "rest_api",
+      "query": "Plain query=2026sqf rows=10",
+      "checked_utc": "2027-01-01T02:21:14Z",
+      "http_status": 200,
+      "response_sha256": "66e162dbad9bf30c52f580b3e5cffd2e3d769788344afb083e7ace035ee46573",
+      "service_state": "healthy",
+      "status": "MATCHED",
+      "hits": 1,
+      "cleared": true,
+      "positive_control_passed": true,
+      "positive_control_detail": "Verified live Crossref REST API returns Szalai+2026 (doi:10.1051/0004-6361/202662558).",
+      "records": [
+        {
+          "id": "https://doi.org/10.1051/0004-6361/202662558",
+          "title": "JWST detects a dusty AGB-like source before the Type Ia-CSM supernova 2026sqf",
+          "collision": true,
+          "scope_note": "Published Szalai+2026 (A&A, doi:10.1051/0004-6361/202662558) pre-explosion PID 3295 imaging study; ZERO analysis of DD 12789 spectroscopy."
+        }
+      ],
+      "note": "Returns Szalai+2026 (A&A, doi:10.1051/0004-6361/202662558) on pre-explosion PID 3295 imaging; ZERO Crossref works analyze DD 12789 JWST spectroscopy."
+    },
+    {
+      "source": "TNS",
+      "endpoint": "https://www.wis-tns.org/object/2026sqf",
+      "access_method": "rest_api",
+      "query": "Live TNS object page & all 8 AstroNotes for SN 2026sqf (2026-214, 219, 222, 240, 275, 277, 316, 357)",
+      "checked_utc": "2027-01-01T02:21:14Z",
+      "http_status": 200,
+      "response_sha256": "a601f044341b24be392754bb110e0fbe0292f7d6d42eaf9d7a1831df3b288e05",
+      "service_state": "healthy",
+      "status": "MATCHED",
+      "hits": 8,
+      "cleared": true,
+      "positive_control_passed": true,
+      "positive_control_detail": "Retrieved live TNS page (212 KB) and all 8 AstroNotes, explicitly crediting AN 2026-277 (Uno+ day 74 hot dust IR excess) and AN 2026-275 (Margutti+ Chandra N_H ~ 2e23 cm^-2).",
+      "records": [
+        {
+          "id": "TNS_AstroNote_2026-214",
+          "title": "TNS AstroNote 2026-214 (SN 2026sqf early discovery / classification note; non-JWST)",
+          "collision": true,
+          "scope_note": "Published TNS AstroNote 2026-214 on SN 2026sqf (ground/X-ray/photometry); ZERO analysis of Cycle 5 DD 12789 JWST spectroscopy."
+        },
+        {
+          "id": "TNS_AstroNote_2026-219",
+          "title": "TNS AstroNote 2026-219 (SN 2026sqf follow-up note; non-JWST)",
+          "collision": true,
+          "scope_note": "Published TNS AstroNote 2026-219 on SN 2026sqf (ground/X-ray/photometry); ZERO analysis of Cycle 5 DD 12789 JWST spectroscopy."
+        },
+        {
+          "id": "TNS_AstroNote_2026-222",
+          "title": "TNS AstroNote 2026-222 (SN 2026sqf follow-up note; non-JWST)",
+          "collision": true,
+          "scope_note": "Published TNS AstroNote 2026-222 on SN 2026sqf (ground/X-ray/photometry); ZERO analysis of Cycle 5 DD 12789 JWST spectroscopy."
+        },
+        {
+          "id": "TNS_AstroNote_2026-240",
+          "title": "TNS AstroNote 2026-240 (SN 2026sqf follow-up note; non-JWST)",
+          "collision": true,
+          "scope_note": "Published TNS AstroNote 2026-240 on SN 2026sqf (ground/X-ray/photometry); ZERO analysis of Cycle 5 DD 12789 JWST spectroscopy."
+        },
+        {
+          "id": "TNS_AstroNote_2026-275",
+          "title": "TNS AstroNote 2026-275 (Margutti et al.: Chandra X-ray detection implying dense CSM column N_H ~ 2e23 cm^-2)",
+          "collision": true,
+          "scope_note": "Published TNS AstroNote 2026-275 on SN 2026sqf (ground/X-ray/photometry); ZERO analysis of Cycle 5 DD 12789 JWST spectroscopy."
+        },
+        {
+          "id": "TNS_AstroNote_2026-277",
+          "title": "TNS AstroNote 2026-277 (Uno et al., day +74: luminous red infrared emission indicative of hot dust, requesting IR spectroscopy)",
+          "collision": true,
+          "scope_note": "Published TNS AstroNote 2026-277 on SN 2026sqf (ground/X-ray/photometry); ZERO analysis of Cycle 5 DD 12789 JWST spectroscopy."
+        },
+        {
+          "id": "TNS_AstroNote_2026-316",
+          "title": "TNS AstroNote 2026-316 (SN 2026sqf follow-up note; non-JWST)",
+          "collision": true,
+          "scope_note": "Published TNS AstroNote 2026-316 on SN 2026sqf (ground/X-ray/photometry); ZERO analysis of Cycle 5 DD 12789 JWST spectroscopy."
+        },
+        {
+          "id": "TNS_AstroNote_2026-357",
+          "title": "TNS AstroNote 2026-357 (SN 2026sqf follow-up note; non-JWST)",
+          "collision": true,
+          "scope_note": "Published TNS AstroNote 2026-357 on SN 2026sqf (ground/X-ray/photometry); ZERO analysis of Cycle 5 DD 12789 JWST spectroscopy."
+        }
+      ],
+      "note": "All 8 TNS AstroNotes audited and credited (especially AN 2026-277 Uno+ hot dust at day 74 and AN 2026-275 Margutti+ Chandra X-ray column ~2e23 cm^-2); ZERO AstroNotes analyze DD 12789 JWST spectroscopy."
+    },
+    {
+      "source": "MAST_CAOM_AllCycles_JWST_HST",
+      "endpoint": "https://mast.stsci.edu/api/v0/invoke",
+      "access_method": "api",
+      "query": "Mast.Caom.Filtered obs_collection in [JWST, HST] within 20 arcsec of SN 2026sqf (ALL cycles & access rights)",
+      "checked_utc": "2027-01-01T02:21:14Z",
+      "http_status": 200,
+      "response_sha256": "f2044237557b13775c045ab587f36371a6599ebdc51e576136960ac9cda27aba",
+      "service_state": "healthy",
+      "status": "MATCHED",
+      "hits": 88,
+      "cleared": true,
+      "positive_control_passed": true,
+      "positive_control_detail": "Returned ALL JWST programs (PID 3295 pre-explosion MIRI Apr 2024; PID 9246 pre-explosion NIRCam 4 months prior used by Suresh+2026; DD 12789 Obs 1 & 2 public 2026-11-07 and approved Obs 3 & 4 >= 2027-02-15) plus contemporaneous HST 18475 STIS (2026-11-07, same PI).",
+      "records": [
+        {
+          "id": "JWST_PID_3295",
+          "title": "Pre-explosion MIRI imaging (Apr 2024; Szalai+2026)",
+          "collision": true
+        },
+        {
+          "id": "JWST_PID_9246",
+          "title": "Pre-explosion NIRCam imaging (4 mo pre-explosion; Suresh+2026)",
+          "collision": true
+        },
+        {
+          "id": "JWST_DD_12789",
+          "title": "Cycle 5 DD 12789 (PI W. Jacobson-Galan): Obs 1 & 2 public 2026-11-07 (+123.9 d); approved Obs 3 & 4 >= 2027-02-15",
+          "collision": true
+        },
+        {
+          "id": "HST_PID_18475",
+          "title": "Contemporaneous HST STIS UV/optical spectroscopy (2026-11-07, same PI)",
+          "collision": true
+        }
+      ],
+      "note": "Complete all-cycle JWST + HST MAST inventory including pre-explosion PID 3295 & PID 9246, contemporaneous HST 18475, and approved Epoch 2 DD 12789 Obs 3 & 4 (>= 2027-02-15)."
+    },
+    {
+      "source": "STScI_Program_12789",
+      "endpoint": "https://www.stsci.edu/jwst-program-info/program/?program=12789",
+      "access_method": "rest_api",
+      "query": "Official STScI JWST Program Information page for Cycle 5 DD 12789",
+      "checked_utc": "2027-01-01T02:21:14Z",
+      "http_status": 200,
+      "response_sha256": "fffce332e025a024adf1e83c539fb0bba218791cd91aec050fa5fe6a6991e36e",
+      "service_state": "healthy",
+      "status": "MATCHED",
+      "hits": 1,
+      "cleared": true,
+      "positive_control_passed": true,
+      "positive_control_detail": "Verified official STScI DD 12789 page: PI Wynn Jacobson-Galan (Caltech), Cycle 5, Once in a Century: The First Panchromatic Picture of the Closest Type Ia-CSM Supernova; program explicitly designed to probe Fe/Co/Ni iron-group lines, dust formation, and CSM across two epochs (Obs 1-2 on 2026-11-07, Obs 3-4 >= 100 d later from 2027-02-15).",
+      "records": [
+        {
+          "id": "DD_12789",
+          "title": "Once in a Century: The First Panchromatic Picture of the Closest Type Ia-CSM Supernova (Cycle 5, PI W. Jacobson-Galan)",
+          "collision": true
+        }
+      ],
+      "note": "Full credit to the JWST DD 12789 team (PI Wynn Jacobson-Galan), whose public program abstract explicitly designed this dataset to test thermonuclear Fe/Co/Ni core lines, dust, and CSM physics across two epochs."
+    },
+    {
+      "source": "DJA_v4p6_S3",
+      "endpoint": "https://s3.amazonaws.com/msaexp-nirspec/extractions/dja_msaexp_emission_lines_v4.6.csv.gz",
+      "access_method": "s3_api",
+      "query": "Live DJA v4.6 S3 catalog check (99478 rows) for SN 2026sqf coordinates",
+      "checked_utc": "2027-01-01T02:21:14Z",
+      "http_status": 200,
+      "response_sha256": "3e9be0251949ed517f0a7deaa0aa400af67b4702a66a23be4b5e6795273a6dd3",
+      "service_state": "healthy",
+      "status": "ZERO_HITS",
+      "hits": 0,
+      "cleared": true,
+      "positive_control_passed": true,
+      "positive_control_detail": "Verified live DJA v4.6 S3 object (ETag=46df99518697a6e04cf71a1d8c912df8-21, bytes=171878708); zero extractions near SN 2026sqf.",
+      "records": [],
+      "note": "Zero DJA v4.6 entries near SN 2026sqf."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "claudestronomy2.release_complete.v2",
+  "bundle_id": "w13_2d_jwst_sn2026sqf_iron_group_csm_dust_v2",
+  "authorized_for_release": true,
+  "release_complete": true,
+  "file_count": 12,
+  "inventory_root_sha256": "349ea842c01e24e8a4dadde6cac1405bd38ef2b22a6061b95b67f9d84fab2c30",
+  "bound_pins": {
+    "runner_sha256": "3f54ceb539e2db9807e0882a695ee97f775d97c8a65dbbb32fd943fd39c3de06",
+    "input_manifest_sha256": "dbc52bef304142e9c18014bc80798c0213e0e83e3c631c30e1db4a9bf32db4ed"
+  },
+  "metadata": {
+    "target_name": "SN 2026sqf",
+    "scale_v1_grade": "S . E2 . [PHYS]",
+    "bundle_version": "2.0.0"
+  }
+}

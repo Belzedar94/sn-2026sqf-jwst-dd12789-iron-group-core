@@ -1,0 +1,9 @@
+feature_key,label,rest_um,chord_mean_exc_mjy,chord_snr_stat,joint_peak_mjy,joint_peak_err_mjy,joint_fwhm_kms,joint_flux_1e14,joint_flux_err_1e14,rival_blend_note
+NiII_6.636,[Ni II] 6.636,6.636,0.3497,9.466,0.837,0.0865,16393.5268,2.201,0.2275,Possible weak H I 13-7 / fringe residual
+NiIII_7.349,[Ni III] 7.349,7.349,2.5386,76.5864,3.2015,0.212,16393.5268,7.602,0.5035,Blended on red side with broad Pf-a 7.460 & Hu-b 7.503
+CoII_10.521,[Co II] 10.521,10.521,0.9169,32.2612,1.5466,0.1038,16393.5268,2.5652,0.1722,May include broad [S IV] 10.511 contribution
+CoIII_11.888,[Co III] 11.888,11.888,1.4172,24.5451,2.789,0.1351,16393.5268,4.094,0.1983,Free local centroid ~12.03 um implies red-side blend (e.g. broad Hu-a/Co II wing); verified point source in s3d
+CoIII_16.391,[Co III] 16.391,16.391,0.5018,15.3746,0.958,0.1254,16393.5268,1.0199,0.1336,Close to narrow H I 10-8 at 16.209 um (masked in fit)
+Ctrl_8.1um,Control 8.1 um,8.1,-0.0399,-0.4337,0.0,0.3676,0.0,0.0,0.0,Clean continuum control (no iron-group excess)
+Ctrl_9.7um,Control 9.7 um,9.7,-0.1285,-1.5635,0.0,0.3676,0.0,0.0,0.0,Clean continuum control (no iron-group excess)
+Ctrl_14.2um,Control 14.2 um,14.2,-0.1392,-1.6936,0.0,0.3676,0.0,0.0,0.0,Clean continuum control (no iron-group excess)

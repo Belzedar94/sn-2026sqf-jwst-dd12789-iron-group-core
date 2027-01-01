@@ -1,0 +1,100 @@
+{
+  "schema": "claudestronomy2.manifest_sha256.v2",
+  "bundle_id": "w13_2d_jwst_sn2026sqf_iron_group_csm_dust_v2",
+  "total_files": 23,
+  "total_bytes": 54155419,
+  "files": {
+    "data/draine_ld93_opacities.json": {
+      "bytes": 6429,
+      "sha256": "eb3d65125860dae285da5e1eea227b1c1048bb3c0cd9ef2ec2aafdf2f29a3ef9"
+    },
+    "data/gate_v0_receipts.json": {
+      "bytes": 14024,
+      "sha256": "c690bac8191667279340e75cda507295ffb3fe46d3ae543cb9b8466400f66d3c"
+    },
+    "data/jwst_spectra/jw12789-o001_t001-s000000001_nirspec_f100lp-g140h-s200a1-s200a2-allslits_cal.fits.gz": {
+      "bytes": 16814904,
+      "sha256": "751e03d9c5d2b5d3ec2d805f32afef544638e92c5606489433b0b520f1cca19e"
+    },
+    "data/jwst_spectra/jw12789-o001_t001-s000000001_nirspec_f100lp-g140h-s200a1-s200a2-allslits_s2d.fits.gz": {
+      "bytes": 3837038,
+      "sha256": "b173f7ad338a68f4e730071979abed90c43f63b6b6557c2496d87aca29453525"
+    },
+    "data/jwst_spectra/jw12789-o001_t001-s000000001_nirspec_f100lp-g140h-s200a1-s200a2-allslits_x1d.fits.gz": {
+      "bytes": 210172,
+      "sha256": "006849f3bcab10ec5bba90ad64d98dbdd1b0eab5f8982a422a6b564cbec4b967"
+    },
+    "data/jwst_spectra/jw12789-o001_t001-s000000001_nirspec_f170lp-g235h-s200a2-s200a1-allslits_x1d.fits.gz": {
+      "bytes": 202307,
+      "sha256": "7d5c40e928764addc65131d2265bb0322a3d0cb0c2581fd191eccc3780e82f9e"
+    },
+    "data/jwst_spectra/jw12789-o001_t001-s000000001_nirspec_f290lp-g395h-s200a1-s200a2-allslits_s2d.fits.gz": {
+      "bytes": 3583851,
+      "sha256": "89db2763e7e00f4b88630a23cd013d6b50b80bed0a2ac571b1163b0730b4eeb1"
+    },
+    "data/jwst_spectra/jw12789-o001_t001-s000000001_nirspec_f290lp-g395h-s200a1-s200a2-allslits_x1d.fits.gz": {
+      "bytes": 195751,
+      "sha256": "022ac8887f3ba62b2352c17a0a8c9eaaed07fcb3017f090776a86c8dce622fb5"
+    },
+    "data/jwst_spectra/jw12789-o002_t001_miri_ch1-long_s3d.fits.gz": {
+      "bytes": 18111019,
+      "sha256": "30fd2d717be2bab3ee33c83184d04f107ef7a75ee33315c46e0a1d9b097133a3"
+    },
+    "data/jwst_spectra/jw12789-o002_t001_miri_ch1-long_x1d.fits.gz": {
+      "bytes": 155602,
+      "sha256": "3819591f49fee760f1067c108b1a9682830002cd8f153fa7747aaf00063fcf91"
+    },
+    "data/jwst_spectra/jw12789-o002_t001_miri_ch1-medium_x1d.fits.gz": {
+      "bytes": 138236,
+      "sha256": "f7c4948944db716e0db762c12f225866877bd399b5744d1d6da08dfd70682a3e"
+    },
+    "data/jwst_spectra/jw12789-o002_t001_miri_ch1-short_x1d.fits.gz": {
+      "bytes": 122624,
+      "sha256": "5b66edca8214e97f0cb01aadaefa52b8844a5a1a28849c869bf3d02705f688c6"
+    },
+    "data/jwst_spectra/jw12789-o002_t001_miri_ch2-long_x1d.fits.gz": {
+      "bytes": 145729,
+      "sha256": "04276da9b62e04b34dbe6803adcec1be5d0b1a290f76b1590aa1b75b853ec5ff"
+    },
+    "data/jwst_spectra/jw12789-o002_t001_miri_ch2-medium_x1d.fits.gz": {
+      "bytes": 130878,
+      "sha256": "12b2b57dc287644f845d4f56814009dbe971699453c860712f835f1b6b2219dc"
+    },
+    "data/jwst_spectra/jw12789-o002_t001_miri_ch2-short_x1d.fits.gz": {
+      "bytes": 117920,
+      "sha256": "36c59af25d95464935aa3fa647736de3c6982b267551dc597151376ace319280"
+    },
+    "data/jwst_spectra/jw12789-o002_t001_miri_ch3-long_x1d.fits.gz": {
+      "bytes": 122309,
+      "sha256": "e2bddc485e7bdd973b385f88762dc0c6c6a42bb2ba1a67e46f0a74e7a813b9a8"
+    },
+    "data/jwst_spectra/jw12789-o002_t001_miri_ch3-medium_x1d.fits.gz": {
+      "bytes": 110501,
+      "sha256": "92e45b4d982ed88988111b53858cd6f908be2677a69c2d56bd77f9d7d8d47900"
+    },
+    "data/jwst_spectra/jw12789-o002_t001_miri_ch3-short_s3d.fits.gz": {
+      "bytes": 9756124,
+      "sha256": "23f09cb75110141f5aca43a3539934e94fc04f6b27e075780281d24782ea6b44"
+    },
+    "data/jwst_spectra/jw12789-o002_t001_miri_ch3-short_x1d.fits.gz": {
+      "bytes": 100036,
+      "sha256": "a06b695048b2b5ef02f4d203604ed4c1275b38a6b4b0bce0a1c00085f1a52946"
+    },
+    "data/jwst_spectra/jw12789-o002_t001_miri_ch4-long_x1d.fits.gz": {
+      "bytes": 93185,
+      "sha256": "f62b7bd2b9940239465987eb49b1f803c980ef7a7202e124447c4c71e8c5196c"
+    },
+    "data/jwst_spectra/jw12789-o002_t001_miri_ch4-medium_x1d.fits.gz": {
+      "bytes": 88152,
+      "sha256": "690922dff62d6847747a6b65e7a92de1b5cff9e49af1f2143737b37b7b2bbdce"
+    },
+    "data/jwst_spectra/jw12789-o002_t001_miri_ch4-short_x1d.fits.gz": {
+      "bytes": 80428,
+      "sha256": "ed1e338dadc8b8e1dbe9b905dcd909d4d8ebd1d1a831d73d52e67a6445a74ed1"
+    },
+    "data/provenance.json": {
+      "bytes": 18200,
+      "sha256": "749abb729d2243840ede1a09c792b167f3ce70d4ed2304540cac54b3f927e792"
+    }
+  }
+}

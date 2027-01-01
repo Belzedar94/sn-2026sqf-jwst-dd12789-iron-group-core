@@ -1,0 +1,60 @@
+{
+  "schema": "claudestronomy2.manifest_sha256.v2",
+  "bundle_id": "w13_2d_jwst_sn2026sqf_iron_group_csm_dust_v2",
+  "total_files": 13,
+  "total_bytes": 1033005,
+  "files": {
+    "release/analysis_master.json": {
+      "bytes": 21189,
+      "sha256": "6d4b9d5dbec8ede056b61f25fa3a59ee2cb7db217261362716decb244ebbf5ef"
+    },
+    "release/figures/fig1_sn2026sqf_v2_iron_group_core_and_dust_opacities.png": {
+      "bytes": 316310,
+      "sha256": "b39dc9571d790b9511d1abf5651b925b729c67dabc183adc85456f3ddb356137"
+    },
+    "release/figures/fig2_sn2026sqf_v2_hei_pcygni_and_oi_bowen.png": {
+      "bytes": 235305,
+      "sha256": "531833c1cd5de38ecae0209bd978ee92565534922000c7f2a18f0148dcaf2ef8"
+    },
+    "release/figures/fig3_sn2026sqf_v2_hi_ladder_wings_and_reddening.png": {
+      "bytes": 217203,
+      "sha256": "0f6f83d0514af9554bb0d696acd1e45179402505e348b70a8d1146d5e00b3ffc"
+    },
+    "release/figures/fig4_sn2026sqf_v2_epoch1_exposures_and_3d_ifu_psfs.png": {
+      "bytes": 215473,
+      "sha256": "0994a5f982c852bb45bfc5ef4c376737240705b050e8f4baa822363a11a85b25"
+    },
+    "release/RELEASE_COMPLETE.json": {
+      "bytes": 627,
+      "sha256": "5976f04daf371adbedd8c80fb2063355a7c829d6896a7a53de807a8e8fb4ed5c"
+    },
+    "release/REPORT.md": {
+      "bytes": 9872,
+      "sha256": "ee27fee64c4857af2cb25e4260f696453d9e909501825f4a846c195b57a486b6"
+    },
+    "release/tables/sn2026sqf_v2_4exp_and_3d_ifu_audit.csv": {
+      "bytes": 1481,
+      "sha256": "f856eebbe7943878b4f34ca49b627d4237256f0372a0b09b9ba7e518b0eed3b6"
+    },
+    "release/tables/sn2026sqf_v2_dust_opacity_models.csv": {
+      "bytes": 691,
+      "sha256": "aee754c1900b0bc2593442f0a040b7be93879912a6c6659900f4ec9ae9bdd271"
+    },
+    "release/tables/sn2026sqf_v2_hei_and_oi_forensics.csv": {
+      "bytes": 705,
+      "sha256": "e6723a88b0097afc98e7f88d9f1b11a914b40f9c8cd4658c4124ae32810fc237"
+    },
+    "release/tables/sn2026sqf_v2_hi_ladder_and_reddening.csv": {
+      "bytes": 2228,
+      "sha256": "f26b47c388bc3c8b22649cab337fab6130637dcb7746afc1f9286c53bc2349ad"
+    },
+    "release/tables/sn2026sqf_v2_iron_group_lines.csv": {
+      "bytes": 1251,
+      "sha256": "16b51c942dd950b6a2699d644d60e959b5b88e40bc2d893895a619fadd8ca0ba"
+    },
+    "release/VERDICT.json": {
+      "bytes": 10670,
+      "sha256": "06cdc0ae837f57a527eb784fcb3426a4ccf94eaf56311890315b3d46610b527a"
+    }
+  }
+}

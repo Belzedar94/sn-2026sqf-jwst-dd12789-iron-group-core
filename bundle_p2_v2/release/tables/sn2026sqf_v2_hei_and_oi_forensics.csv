@@ -1,0 +1,4 @@
+feature,rest_um,v_kms,v_stat_err_kms,v_sys_zp_kms,width_or_edge_kms,ew_direct_A,ew_model_A,flux_1e14,dbic_sc,note
+HeI_1.0833_PCygni_HostFrame,1.08333,-227.6705,15.0671,15.676,-530.0,3.6234,8.6688,0.0,5090.7484,Local G140H frame v_abs=-247.1 km/s; compare Suresh+2026 50 km/s wind & SN 2005gj 120-295 km/s (Trundle+2008)
+OI_1.1290_Lyb_Bowen_Unresolved,1.129,5.2213,5.0,15.676,134.6373,0.0,0.0,1.1536,1019.5779,UNRESOLVED vs STScI G140H R=2158 (139 km/s); qualitative Ly-beta Bowen pumping in optically thick H-alpha
+OI_1.31685_Vacuum_Ctrl_NULL,1.31685,38.2303,0.0,15.676,139.0,0.0,0.0,0.0442,-10.181,Vacuum 1.31685 um covered in 2/4 exposures (S200A2 only; S200A1 gap 1.299-1.333 um); ratio > 26:1 (3-sig)

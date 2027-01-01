@@ -1,0 +1,9 @@
+model_id,k,n_pts,chi2,chi2_red,t1_k,t2_or_beta_or_tau,status
+M1_ModBB_Empirical,4,25,28.3665,1.3508,937.1445,0.1735,accepted_empirical
+M2_ThinSilicate_LD93_1T,3,25,7342.8297,333.765,424.8264,0.0,rejected_overwhelmingly
+M3_ThinSilicate_LD93_2T,5,25,6656.574,332.8287,1101.1475,200.0561,rejected_overwhelmingly
+M4_OpaqueSilicate_LD93_FreeTau,4,25,40.2458,1.9165,1052.607,200.0,not_excluded_opaque_tau
+M5_ThinGraphite_LD93_1T,3,25,147.9374,6.7244,555.865,0.0,rejected_1T_thin
+M6_ThinAmorphCarbon_1T,3,25,345.0206,15.6828,585.015,0.0,rejected_1T_thin
+M7_OpaqueAmorphCarbon_FreeTau,4,25,32.1942,1.5331,1021.4542,5.044,accepted
+M8_ThinAmorphCarbon_2T,5,25,34.5813,1.7291,721.647,303.8446,accepted
